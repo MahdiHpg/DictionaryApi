@@ -1,0 +1,95 @@
+* {
+  padding: 0;
+  margin: 0;
+  outline: none;
+  box-sizing: border-box;
+  font-size: 22px;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #302b47;
+}
+
+.container {
+  width: 600px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 30px;
+}
+/* ? user word */
+.userWord {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: start;
+  align-items: center;
+  padding: 10px;
+}
+.userWord #userWordInput {
+  flex: 1 1 auto;
+  height: 45px;
+  display: block;
+  padding: 5px 10px;
+  background-color: transparent !important;
+  color: aliceblue;
+  border: none !important;
+  border-bottom: 1px solid #ccc !important;
+}
+.userWord #userWordInput::placeholder {
+  color: aliceblue;
+}
+.userWord .submitBtn {
+  position: relative;
+  cursor: pointer;
+}
+.userWord .submitBtn #wordDetailsBtn {
+  flex: 0 1 auto;
+  padding: 10px 20px;
+  background-color: green;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+.userWord .submitBtn:hover #wordDetailsBtn {
+  background-color: darkgreen;
+  cursor: pointer;
+}
+.userWord .submitBtn img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20px;
+  height: 20px;
+}
+
+/* ? word details */
+.wordDetailsContainer {
+  width: 100%;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: 15px;
+  background-color: aliceblue;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  direction: ltr;
+}
+
+.wordDetailsContainer:hover {
+  transform: scale(1.02);
+}
